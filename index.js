@@ -8,7 +8,7 @@ import cors from 'cors';
 dotenv.config();
 
 // Pega a chave de API do ambiente seguro do servidor.
-const apiKey = AIzaSyDo-cB-kgkWERn1HmE1pk6VJ00SC7ISMVU;
+const apiKey = "AIzaSyDo-cB-kgkWERn1HmE1pk6VJ00SC7ISMVU";
 if (!apiKey) {
   throw new Error("GEMINI_API_KEY não encontrada. Verifique seu arquivo .env no diretório do backend.");
 }
@@ -153,4 +153,5 @@ app.listen(port, () => {
   console.log(`Servidor backend seguro rodando em http://localhost:${port}`);
   console.log('Aguardando requisições do frontend...');
 });
+
 
